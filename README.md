@@ -7,13 +7,12 @@
 
 </div >
 
-<!--
 ### About
 
-Hi! I’m Charlotte, a junior Computer Science and Statistics major at the University of Florida with experience in data engineering, software development, and statistical analysis, though my overarching interest is in using technology to understand and improve real-world systems. Lately, I’ve been dabbling with hardware, attempting to learn the ukulele, and generally trying to learn a little more about everything. Present interests include spatiotemporal data, causal inference, and systems programming.
+Hi! I’m Charlotte, a junior Computer Science & Statistics major at the University of Florida. Lately, I’ve been dabbling with hardware, attempting to learn the ukulele, and generally trying to learn a little bit more about everything. Present interests include spatiotemporal data, causal inference, and systems programming. Welcome to my GitHub!
 
 ### Fun Facts / Hot Takes
 - I can whistle both inwards and outwards, with pitches!
 - I have strong feelings about the Oxford comma (decidedly in favor)
 - UF’s azaleas are wildly underappreciated 🌸
-- My childhood dream job was to be a S.H.I.E.L.D. agent -->
+- My childhood dream job was to be a S.H.I.E.L.D. agent
